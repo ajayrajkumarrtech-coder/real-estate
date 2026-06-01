@@ -37,3 +37,5 @@ pnpm-debug.log*
 # Git push scripts
 git-push.ps1
 git-push.bat
+remove-readmes.ps1
+remove-readmes.bat
